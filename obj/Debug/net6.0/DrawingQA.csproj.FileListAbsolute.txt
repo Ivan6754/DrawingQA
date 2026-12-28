@@ -1,0 +1,12 @@
+C:\Users\Ivan\Desktop\AGASU\NanoCAD\DrawingQA\bin\Debug\net6.0\DrawingQA.deps.json
+C:\Users\Ivan\Desktop\AGASU\NanoCAD\DrawingQA\bin\Debug\net6.0\DrawingQA.dll
+C:\Users\Ivan\Desktop\AGASU\NanoCAD\DrawingQA\bin\Debug\net6.0\DrawingQA.pdb
+C:\Users\Ivan\Desktop\AGASU\NanoCAD\DrawingQA\obj\Debug\net6.0\DrawingQA.csproj.AssemblyReference.cache
+C:\Users\Ivan\Desktop\AGASU\NanoCAD\DrawingQA\obj\Debug\net6.0\DrawingQA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ivan\Desktop\AGASU\NanoCAD\DrawingQA\obj\Debug\net6.0\DrawingQA.AssemblyInfoInputs.cache
+C:\Users\Ivan\Desktop\AGASU\NanoCAD\DrawingQA\obj\Debug\net6.0\DrawingQA.AssemblyInfo.cs
+C:\Users\Ivan\Desktop\AGASU\NanoCAD\DrawingQA\obj\Debug\net6.0\DrawingQA.csproj.CoreCompileInputs.cache
+C:\Users\Ivan\Desktop\AGASU\NanoCAD\DrawingQA\obj\Debug\net6.0\DrawingQA.dll
+C:\Users\Ivan\Desktop\AGASU\NanoCAD\DrawingQA\obj\Debug\net6.0\refint\DrawingQA.dll
+C:\Users\Ivan\Desktop\AGASU\NanoCAD\DrawingQA\obj\Debug\net6.0\DrawingQA.pdb
+C:\Users\Ivan\Desktop\AGASU\NanoCAD\DrawingQA\obj\Debug\net6.0\ref\DrawingQA.dll
